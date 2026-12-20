@@ -30,7 +30,7 @@ export const config = {
 
   recepcion: {
     titulo: "La Recepción",
-    hora: "4:00 PM", // ← pon la hora (ej. "3:00 PM") y aparecerá automáticamente
+    hora: "4:30 PM", // ← pon la hora (ej. "3:00 PM") y aparecerá automáticamente
     lugar: "Salón Paraíso Escondido (La Escondida Jardín)",
     direccion: "Callejón Privada La Escondida s/n, Xoxocotla, Morelos",
     mapa: "",
